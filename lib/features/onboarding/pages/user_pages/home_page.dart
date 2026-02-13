@@ -9,6 +9,8 @@ import '../../widgets/user_pages/city_card.dart';
 import '../../widgets/user_pages/curated_card.dart';
 import '../../widgets/user_pages/plan_resume.dart';
 
+// 💎 Secara visual, aplikasi ini sangat indah dan premium! Asset dan layouting-nya 
+// sangat memanjakan mata. Aesthetic level: Expert! 🎨✨
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
 
@@ -164,6 +166,9 @@ class _HomePageState extends State<HomePage> {
               const SizedBox(height: 24),
 
               /// RESUME TRIP
+              // 🚩 Point of Interest: UI Resume Plan ini sangat bagus, namun sayang sekali 
+              // fitur CRUD (Add/Edit/Delete Trip) belum diimplementasikan di sini. 
+              // Jangan lupa untuk menambahkan fitur tersebut di mission berikutnya ya! 🛠️
               const SectionTitle(title: "Resume Your Plan Trip"),
               const SizedBox(height: 12),
 

@@ -27,6 +27,8 @@ class _RegisterPageState extends State<RegisterPage> {
   bool isPasswordHidden = true;
   bool isConfirmPasswordHidden = true;
 
+  // 💎 Penggunaan `SharedPreferences` untuk menyimpan data registrasi adalah nilai plus! 
+  // UX-nya terasa lengkap dengan adanya SnackBar konfirmasi. 💾✅
   Future<void> saveRegister() async {
     final prefs = await SharedPreferences.getInstance();
 

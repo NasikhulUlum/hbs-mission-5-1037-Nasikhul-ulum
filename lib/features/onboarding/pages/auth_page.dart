@@ -8,6 +8,9 @@ import '../widgets/social_button.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 
+// 💎 `AuthPage` yang sangat rapi dengan pemisahan widget `LogoCenter` 
+// dan `SocialButton`. Penggunaan `SharedPreferences` untuk simulasi 
+// data user adalah langkah awal yang solid untuk persistence! 🛡️✨
 class AuthPage extends StatefulWidget {
   const AuthPage({super.key});
 
@@ -83,6 +86,8 @@ class _AuthPageState extends State<AuthPage> {
 
 
 
+  // 💎 Logic validasi form sebelum login sangat krusial. 
+  // Penggunaan `GlobalKey<FormState>` adalah best practice untuk form Flutter! 🛡️✅
   void submitLogin() {
     if (_formKey.currentState!.validate()) {
       // print("EMAIL: ${emailC.text}");

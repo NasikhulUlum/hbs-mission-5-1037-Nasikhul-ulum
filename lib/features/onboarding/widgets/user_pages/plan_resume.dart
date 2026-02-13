@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+// 💎 `PlanResume` menggunakan `LinearProgressIndicator` untuk memberikan feedback visual
+// tentang progres perjalanan pengguna. UX yang sangat informatif! 📊🚀
 class PlanResume extends StatelessWidget {
   final String title;
   final String image;

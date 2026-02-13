@@ -33,10 +33,10 @@ dependencies:
   shared_preferences: ^2.2.2
 
   # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.8
   google_fonts: ^8.0.0
 
+// 💎 Paket `shared_preferences` sudah siap digunakan. Ini adalah langkah 
+// awal yang tepat untuk implementasi persistensi data user. 📦🔐
 dev_dependencies:
   flutter_test:
     sdk: flutter
