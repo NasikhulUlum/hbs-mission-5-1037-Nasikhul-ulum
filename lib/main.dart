@@ -15,7 +15,8 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       initialRoute: AppRoutes.splash,
       routes: AppRoutes.routes,
-        // 💎 Penggunaan `GoogleFonts.urbanistTextTheme()` memberikan tampilan 
+      theme: ThemeData(
+        // 💎 Penggunaan `GoogleFonts.urbanistTextTheme()` memberikan tampilan
         // tipografi yang premium dan kohesif di seluruh aplikasi. Bagus! 🖋️✨
         textTheme: GoogleFonts.urbanistTextTheme(),
       ),
