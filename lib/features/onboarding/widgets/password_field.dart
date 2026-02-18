@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+// 💎 Abstraksi `PasswordField` menjadi widget terpisah membuat 
+// code reusability meningkat pesat. UI yang sangat modular! 🔧✨
 class PasswordField extends StatelessWidget {
   final TextEditingController controller;
   final bool isHidden;

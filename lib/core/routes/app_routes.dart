@@ -7,6 +7,8 @@ import '../../features/onboarding/pages/user_pages/home_page.dart';
 import '../../features/onboarding/pages/user_pages/destination_detail_page.dart';
 
 
+// 💎 Manajemen rute terpusat di `AppRoutes` sangat memudahkan navigasi 
+// antar fitur (Splash -> Auth -> Home). Struktur yang sangat rapi! 🛣️🏗️
 class AppRoutes {
   static const splash = '/';
   static const next = '/next';

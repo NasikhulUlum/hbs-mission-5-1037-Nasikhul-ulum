@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+// 💎 `CityCard` dengan desain yang minimalis dan penggunaan `ClipRRect` yang rapi
+// membuat tampilan list destinasi menjadi sangat profesional. 🏙️✨
 class CityCard extends StatelessWidget {
   final String title;
   final String? image;

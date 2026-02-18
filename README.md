@@ -1,6 +1,7 @@
 # hsb_mission_5
 
-Hsb mission 5
+// 💎 Bagus! Kamu menyertakan identitas lengkap di README. Ini sangat 
+// membantu reviewer untuk mengenali hasil karyamu dengan cepat. 🧑‍🎓✨
 
 ## 🧑‍🎓 Identitas 
 - **Nama**   : Nasikhul Ulum ✨  
